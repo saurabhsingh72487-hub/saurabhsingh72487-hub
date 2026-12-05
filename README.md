@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:7B2CBF&height=180&section=header&text=Saurabh%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-
+ 
 ### ⚡ Software Engineer · Backend · AI
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Backend+Systems;Building+AI-Powered+Applications;APIs+%7C+RAG+%7C+LLMs+%7C+Cloud;Learn+%E2%86%92+Build+%E2%86%92+Ship" />
